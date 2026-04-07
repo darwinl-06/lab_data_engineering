@@ -1,0 +1,58 @@
+.data/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Editor / IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# === Virtual environments ===
+.venv/
+venv/
+env/
+ENV/
+
+# === Testing / tooling ===
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# === Jupyter ===
+.ipynb_checkpoints/
+
+# === Logs ===
+*.log
+
+# === Environment variables / secrets ===
+.env
+.env.*
+*.pem
+*.key
+
+# === Data artifacts (optional) ===
+# Descomenta si no quieres versionar datasets/modelos
+# data/
+# datasets/
+# models/
